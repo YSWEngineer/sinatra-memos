@@ -1,5 +1,7 @@
-require "sinatra"
+# frozen_string_literal: true
 
-get "/" do
-  "Hello"
+require 'sinatra'
+
+get '/' do
+  'Hello'
 end

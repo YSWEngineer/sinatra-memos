@@ -1,7 +1,14 @@
-source "https://rubygems.org"
+# frozen_string_literal: true
 
-ruby "4.0.6"
+source 'https://rubygems.org'
 
-gem "puma", "~> 8.0.0"
-gem "rackup", "~> 2.3.0"
-gem "sinatra", "~> 4.2.0"
+ruby '4.0.6'
+
+gem 'puma', '~> 8.0.0'
+gem 'rackup', '~> 2.3.0'
+gem 'sinatra', '~> 4.2.0'
+
+group :development do
+  gem 'erb_lint', require: false
+  gem 'rubocop-fjord', require: false
+end
